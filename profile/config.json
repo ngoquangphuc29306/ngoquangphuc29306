@@ -1,0 +1,127 @@
+{
+  "username": "ngoquangphuc29306",
+  "name": "PHUC",
+  "role": "Software Engineering student and aspiring AI/ML Engineer building intelligent end-to-end systems.",
+  "location": "Da Nang, Vietnam",
+  "photo": "portrait.png",
+  "mask": "M110 640 L182 620 213 580 207 544 177 486 150 433 146 361 Q87 260 138 146 Q173 60 283 50 Q362 38 476 139 Q544 193 509 309 Q538 313 511 400 L470 440 460 555 494 583 513 640Z",
+  "about": [
+    [
+      "2026-12-20",
+      "feat: improve punTOEIC and build a better English learning experience"
+    ],
+    [
+      "2026-11-26",
+      "explore: develop AI agents for intelligent livestream shopping with Mo:Live"
+    ],
+    [
+      "2026-11-24",
+      "build: develop RubikVision with YOLO-powered computer vision and interactive 3D solving guidance"
+    ],
+    [
+      "2026-06-09",
+      "init: create a repository to document my AI and machine learning studies"
+    ]
+  ],
+  "stack": [
+    "Python",
+    "C",
+    "C++",
+    "PyTorch",
+    "scikit-learn",
+    "RAG",
+    "LLMs",
+    "NumPy",
+    "Pandas",
+    "FastAPI",
+    "Supabase",
+    "PostgreSQL",
+    "pgvector",
+    "Git",
+    "GitHub",
+    "Codex"
+  ],
+  "projects": [
+    {
+      "name": "punTOEIC",
+      "link": "https://github.com/ngoquangphuc29306/pun-Toeic",
+      "website": "https://puntoeic.com",
+      "description": "An AI-powered TOEIC learning platform featuring structured courses, grammar practice, mock exams, personalized vocabulary, spaced repetition, interactive games, and learning progress analytics.",
+      "languages": "TypeScript",
+      "tags": [
+        "EdTech",
+        "AI",
+        "TOEIC",
+        "Next.js",
+        "React",
+        "Supabase",
+        "PostgreSQL",
+        "Gamification",
+        "Spaced Repetition"
+      ]
+    },
+    {
+      "name": "SafeNest AI",
+      "link": "https://github.com/ngoquangphuc29306/safenest-ai",
+      "website": "https://safenest-ai-plum.vercel.app",
+      "description": "An AI-assisted student housing platform featuring verified rental listings, intelligent rental contract analysis, Vietnamese OCR, legal document retrieval, and automated risk assessment.",
+      "languages": "Python, TypeScript",
+      "tags": [
+        "AI",
+        "RAG",
+        "OCR",
+        "NLP",
+        "LLM",
+        "FastAPI",
+        "React",
+        "Supabase",
+        "PostgreSQL",
+        "LegalTech"
+      ]
+    },
+    {
+      "name": "Mo:Live",
+      "link": "https://github.com/ngoquangphuc29306/live-simulator",
+      "website": "https://livehunt-agent.duckdns.org",
+      "description": "An AI-powered livestream shopping assistant featuring real-time deal discovery, seller interaction, personalized recommendations, price comparison, and autonomous purchasing in a simulated environment.",
+      "languages": "Python, C#, TypeScript",
+      "tags": [
+        "AI Agents",
+        "Agentic AI",
+        "LangGraph",
+        "LangChain",
+        "OpenAI",
+        "FastAPI",
+        ".NET",
+        "LiveKit",
+        "PostgreSQL",
+        "E-commerce"
+      ]
+    },
+    {
+      "name": "RubikVision",
+      "link": "https://github.com/ngoquangphuc29306/yolo-rubik-detect",
+      "website": null,
+      "description": "An AI-powered Rubik's Cube solving application featuring real-time webcam detection using YOLO26s, cube state reconstruction, two-phase solving algorithms, and interactive 3D step-by-step guidance.",
+      "languages": "Python, TypeScript",
+      "tags": [
+        "Computer Vision",
+        "Deep Learning",
+        "YOLO",
+        "Object Detection",
+        "FastAPI",
+        "React",
+        "Three.js",
+        "WebSocket",
+        "Digital Twin"
+      ]
+    }
+  ],
+  "links": {
+    "Instagram": "https://www.instagram.com/q_phuc_n/",
+    "GitHub": "https://github.com/ngoquangphuc29306",
+    "LinkedIn": "https://www.linkedin.com/in/quang-ph%C3%BAc-ng%C3%B4-557268233/",
+    "Email": "mailto:quangphuc29306@gmail.com"
+  }
+}
+
