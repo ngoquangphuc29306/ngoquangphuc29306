@@ -222,7 +222,7 @@ ${body}</svg>`;
   heading("git log --graph");
   let y = 105;
   cfg.about.forEach(([date, msg], i) => {
-    const lines = wrap(msg, 80),
+    const lines = wrap(msg, 68),
       height = lines.length * 29 + 27;
     if (i < cfg.about.length - 1)
       for (let j = 0; j < height; j += 8)
@@ -237,7 +237,7 @@ ${body}</svg>`;
         accent,
       );
       text(1246, y, date, 19, muted, "end");
-      lines.forEach((line, j) => text(190, y + j * 29, line, 19));
+      lines.forEach((line, j) => text(190, y + j * 29, line, 21));
       if (!i) text(190, y + 29, "(HEAD -> main)", 18, accent);
     });
     y += height + (i ? 0 : 29);
@@ -279,8 +279,9 @@ ${body}</svg>`;
           "drop",
         );
       }
+    box(x - 30, 288 - h * 20, 60, 28, bg);
     group("fade", i * 125 + h * 88, () =>
-      text(x, 320 - h * 20, n, 23, ink, "middle"),
+      text(x, 311 - h * 20, n, 23, ink, "middle"),
     );
     text(x, 372, keys[i], 19, muted, "middle");
   });
@@ -339,7 +340,7 @@ ${body}</svg>`;
     if (run.length > best.length) best = run.slice();
   });
   const span = (a) =>
-    a.length ? days[a[0]].date + " - " + days[a.at(-1)].date : "No active days";
+    a.length ? days[a[0]].date + " - " + days[a.at(-1)].date : "As of " + days.at(-1).date;
   const metrics = [
     ["Contributions", data.total, span([0, days.length - 1])],
     ["Current streak", run.length, span(run)],
@@ -385,31 +386,31 @@ ${body}</svg>`;
   await save("projects", 1280, 82, "Selected projects");
   for (const [i, p] of cfg.projects.entries()) {
     const repo = p.link.split("/").at(-1);
-    text(30, 53, p.name, 30);
-    text(599, 51, repo, 18, muted, "end");
-    wrap(p.description, 49).forEach((line, j) =>
-      text(30, 101 + j * 28, line, 19),
+    text(30, 54, p.name, 33);
+    text(599, 51, p.openWebsite ? new URL(p.website).hostname : repo, 19, muted, "end");
+    wrap(p.summary ?? p.description, 42).forEach((line, j) =>
+      text(30, 103 + j * 32, line, 22),
     );
-    pixel(31, 244, 15, red[3], 180);
-    text(57, 259, p.languages, 19, accent);
+    pixel(31, 205, 16, red[3], 180);
+    text(59, 221, p.languages, 21, accent);
     let x = 30,
-      y = 286;
-    p.tags.forEach((tag, j) => {
-      const w = tag.length * 10 + 22;
+      y = 247;
+    (p.highlights ?? p.tags).forEach((tag, j) => {
+      const w = tag.length * 12 + 28;
       if (x + w > 607) {
         x = 30;
         y += 40;
       }
       group("flip", j * 115, () => {
-        box(x, y, w, 32, red[0], 5);
-        text(x + 10, y + 22, tag, 16);
+        box(x, y, w, 39, red[0], 5);
+        text(x + 14, y + 26, tag, 19);
       });
       x += w + 8;
     });
     await save(
       "project-" + (i + 1),
       630,
-      424,
+      316,
       p.name +
         " · " +
         repo +
@@ -419,19 +420,17 @@ ${body}</svg>`;
         p.languages +
         " · " +
         p.tags.join(", "),
-      p.link,
+      p.openWebsite ? p.website : p.link,
     );
-    if (!dark && i % 2) {
-      const sites = cfg.projects.slice(i - 1, i + 1).filter((p) => p.website);
-      if (sites.length)
-        rows.push(
-          sites
-            .map(
-              (p) => `<a href="${escape(p.website)}">${escape(p.name)} ↗</a>`,
-            )
-            .join(" &nbsp; · &nbsp; "),
-        );
-    }
+  }
+  for (const [i, p] of cfg.projects.entries()) {
+    if (!p.website || p.openWebsite) continue;
+    for (let j = 0; j < 4; j++)
+      pixel(30 + j * 20, 31, 16, red[j + 1], j * 130);
+    text(131, 47, p.name + " · Live demo", 22);
+    for (const j of [0,1,2,4,5,6,8])
+      pixel(568+j%3*10,24+Math.floor(j/3)*10,8,accent,j*55);
+    await save("demo-" + (i + 1), 630, 78, p.name + " live demo", p.website);
   }
   for (const [label, url] of Object.entries(cfg.links)) {
     group("flip", 140, () => logo(label, 41, 27, 34));

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="2026-12-20 feat: improve punTOEIC and build a better English learning experience / 2026-11-26 explore: develop AI agents for intelligent livestream shopping with Mo:Live / 2026-11-24 build: develop RubikVision with YOLO-powered computer vision and interactive 3D solving guidance / 2026-06-09 init: create a repository to document my AI and machine learning studies"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="2026-12-20 feat: improve TOEIC practice in punTOEIC / 2026-11-24 build: add YOLO detection and 3D guidance to RubikVision / 2026-10-24 feat: flag rental contract risks with AI in SafeNest AI / 2026-06-09 init: start my AI and ML study log"></picture>
 </p>
 
 <p align="center">
@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Sample data. Commits 320, PRs 28, Issues 12, Stars 48, Repos 22"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Sample data. Language share by bytes: Python 42.0%, TypeScript 27.0%, C++ 13.0%, JavaScript 10.0%, C 5.0%, Other 3.0%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 762, PRs 75, Issues 0, Stars 0, Repos 13"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Language share by bytes: Jupyter Notebook 66.2%, C# 11.8%, TypeScript 10.6%, Python 5.3%, JavaScript 3.7%, Other 2.4%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Sample data. Contributions 511 2026-01-01 - 2026-12-31, Current streak 2 2026-12-30 - 2026-12-31, Longest streak 9 2026-07-20 - 2026-07-28"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 853 2025-12-21 - 2026-12-21, Current streak 0 As of 2026-12-21, Longest streak 22 2026-05-22 - 2026-06-12"></picture>
 </p>
 
 <p align="center">
@@ -24,12 +24,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ngoquangphuc29306/pun-Toeic"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img width="49%" src="profile/cards/project-1-light.svg" alt="punTOEIC · pun-Toeic · An AI-powered TOEIC learning platform featuring structured courses, grammar practice, mock exams, personalized vocabulary, spaced repetition, interactive games, and learning progress analytics. TypeScript · EdTech, AI, TOEIC, Next.js, React, Supabase, PostgreSQL, Gamification, Spaced Repetition"></picture></a>
+<a href="https://puntoeic.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img width="49%" src="profile/cards/project-1-light.svg" alt="punTOEIC · pun-Toeic · An AI-powered TOEIC learning platform featuring structured courses, grammar practice, mock exams, personalized vocabulary, spaced repetition, interactive games, and learning progress analytics. TypeScript · EdTech, AI, TOEIC, Next.js, React, Supabase, PostgreSQL, Gamification, Spaced Repetition"></picture></a>
 <a href="https://github.com/ngoquangphuc29306/safenest-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img width="49%" src="profile/cards/project-2-light.svg" alt="SafeNest AI · safenest-ai · An AI-assisted student housing platform featuring verified rental listings, intelligent rental contract analysis, Vietnamese OCR, legal document retrieval, and automated risk assessment. Python, TypeScript · AI, RAG, OCR, NLP, LLM, FastAPI, React, Supabase, PostgreSQL, LegalTech"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://puntoeic.com">punTOEIC ↗</a> &nbsp; · &nbsp; <a href="https://safenest-ai-plum.vercel.app">SafeNest AI ↗</a>
 </p>
 
 <p align="center">
@@ -38,7 +34,8 @@
 </p>
 
 <p align="center">
-<a href="https://livehunt-agent.duckdns.org">Mo:Live ↗</a>
+<a href="https://safenest-ai-plum.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/demo-2-dark.svg"><img width="49%" src="profile/cards/demo-2-light.svg" alt="SafeNest AI live demo"></picture></a>
+<a href="https://livehunt-agent.duckdns.org"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/demo-3-dark.svg"><img width="49%" src="profile/cards/demo-3-light.svg" alt="Mo:Live live demo"></picture></a>
 </p>
 
 <p align="center">

@@ -8,19 +8,19 @@
   "about": [
     [
       "2026-12-20",
-      "feat: improve punTOEIC and build a better English learning experience"
-    ],
-    [
-      "2026-11-26",
-      "explore: develop AI agents for intelligent livestream shopping with Mo:Live"
+      "feat: improve TOEIC practice in punTOEIC"
     ],
     [
       "2026-11-24",
-      "build: develop RubikVision with YOLO-powered computer vision and interactive 3D solving guidance"
+      "build: add YOLO detection and 3D guidance to RubikVision"
+    ],
+    [
+      "2026-10-24",
+      "feat: flag rental contract risks with AI in SafeNest AI"
     ],
     [
       "2026-06-09",
-      "init: create a repository to document my AI and machine learning studies"
+      "init: start my AI and ML study log"
     ]
   ],
   "stack": [
@@ -58,7 +58,14 @@
         "PostgreSQL",
         "Gamification",
         "Spaced Repetition"
-      ]
+      ],
+      "summary": "Practice TOEIC with mock exams, track your scores and review vocabulary with spaced repetition.",
+      "highlights": [
+        "Next.js",
+        "Supabase",
+        "EdTech"
+      ],
+      "openWebsite": true
     },
     {
       "name": "SafeNest AI",
@@ -77,6 +84,12 @@
         "Supabase",
         "PostgreSQL",
         "LegalTech"
+      ],
+      "summary": "Scan Vietnamese rental contracts with OCR and use AI to spot risky clauses before signing.",
+      "highlights": [
+        "OCR",
+        "RAG",
+        "FastAPI"
       ]
     },
     {
@@ -96,6 +109,12 @@
         "LiveKit",
         "PostgreSQL",
         "E-commerce"
+      ],
+      "summary": "Compare live deals, chat with sellers and let an AI agent simulate a purchase during a livestream.",
+      "highlights": [
+        "LangGraph",
+        "LiveKit",
+        ".NET"
       ]
     },
     {
@@ -114,6 +133,12 @@
         "Three.js",
         "WebSocket",
         "Digital Twin"
+      ],
+      "summary": "Scan a Rubik’s Cube with a webcam. YOLO detects each face, then a 3D guide shows every move.",
+      "highlights": [
+        "YOLO",
+        "Three.js",
+        "FastAPI"
       ]
     }
   ],
@@ -124,4 +149,3 @@
     "Email": "mailto:quangphuc29306@gmail.com"
   }
 }
-
