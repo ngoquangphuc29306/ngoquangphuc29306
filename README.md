@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 762, PRs 75, Issues 0, Stars 0, Repos 13"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 763, PRs 75, Issues 0, Stars 0, Repos 13"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Language share by bytes: Jupyter Notebook 66.2%, C# 11.8%, TypeScript 10.6%, Python 5.3%, JavaScript 3.7%, Other 2.4%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 853 2025-12-21 - 2026-12-21, Current streak 0 As of 2026-12-21, Longest streak 22 2026-05-22 - 2026-06-12"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 855 2025-12-21 - 2026-12-21, Current streak 1 2026-12-21 - 2026-12-21, Longest streak 22 2026-05-22 - 2026-06-12"></picture>
 </p>
 
 <p align="center">
